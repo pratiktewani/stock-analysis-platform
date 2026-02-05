@@ -1,0 +1,11 @@
+streamlit
+yfinance
+pandas
+pandas-ta
+plotly
+matplotlib
+scikit-learn
+tensorflow
+textblob
+requests
+numpy
